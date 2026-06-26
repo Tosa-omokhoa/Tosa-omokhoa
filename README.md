@@ -2,7 +2,7 @@
   
 # 👋 Hi, the name is Omokhoa Oshose Tosayoname
 
-### Data Scientist | AI/ML Researcher | Project Manager | UI/UX Enthusiast
+### Data Scientist | AI/ML Researcher | Project Manager | UI/UX Enthusiast | Vibe Coder
 
 *Building at the intersection of engineering, artificial intelligence, and creative design*
 
